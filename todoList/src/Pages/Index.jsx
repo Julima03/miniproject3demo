@@ -1,0 +1,20 @@
+import TodoList from "../Components/TodoList";
+import TodoSubmitForm from "../Components/TodoSubmitForm";
+import { Grid } from "@mui/material";
+
+export default function Index() {
+  return (
+    <>
+    this is the home page
+      <Grid container>
+        <Grid offset={3}>
+          <TodoSubmitForm />
+        </Grid>
+      </Grid>
+
+      <Grid container spacing={2}>
+        <TodoList></TodoList>
+      </Grid>
+    </>
+  );
+}
